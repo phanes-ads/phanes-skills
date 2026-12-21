@@ -27,7 +27,7 @@ Platform details change. When a number or a rule matters for a decision, confirm
   | Conversions in the last 30 days | Sensible direction |
   |---|---|
   | Very few (below roughly 15) | Build volume: maximize clicks, or maximize conversions with a micro conversion as temporary fuel. No target yet. Fix tracking and structure first. |
-  | Roughly 15 or more, stable | Maximize conversions (or conversion value) without a target; set a target only after one or two conversion cycles on it. Google documents at least 15 conversions in the last 30 days for target ROAS on Search and Shopping; target CPA has no required minimum, but Google recommends about 30 conversions over the evaluation period. |
+  | Roughly 15 or more, stable | Maximize conversions (or conversion value) without a target; set a target only after one or two conversion cycles on it. Google documents at least 15 conversions in the last 30 days for target ROAS on Search and Shopping; target CPA has no required minimum and can start with no conversion history, but Google recommends about 30 conversions over the evaluation period. |
   | Enough for stable weekly results | Target CPA or ROAS, adjusted in small steps. |
 
 - A target CPA or ROAS is an average goal, not a cap.
@@ -37,6 +37,7 @@ Platform details change. When a number or a rule matters for a decision, confirm
 - Not budget-limited: the target is the lever.
 - A strategy without a target spends the full budget; actual cost or return floats.
 - Enhanced CPC is no longer available for Search and Display (since the week of 31 March 2025); campaigns that were not migrated behave like manual CPC. Move to Smart Bidding if data allows.
+- Since June 2026 Google labels "Maximize conversions with a Target CPA" as "Target CPA" and "Maximize conversion value with a Target ROAS" as "Target ROAS"; the behavior is unchanged.
 - Do not set bid limits on target CPA or ROAS outside portfolio strategies.
 - Phone calls: if call reporting is turned off, calls stop counting as conversions, which can starve strategies that depend on them; choose the strategy deliberately.
 

@@ -36,7 +36,7 @@ Each item: what to look at, what a problem looks like, what to do.
 - **No target at all:** maximize conversions or value spends the whole budget; actual CPA or ROAS floats with it.
 - **Enhanced CPC** is no longer available for Search and Display (since the week of 31 March 2025); campaigns that were not migrated behave like manual CPC. Consider Smart Bidding if there is enough data.
 - **Bid limits** are not available with target CPA or ROAS outside portfolio strategies.
-- **Learning resets** (judge nothing right after): Google lists these triggers for the Learning status: a new or reactivated bid strategy, campaigns, ad groups or keywords added to or removed from the strategy, and a significant change to the conversion goals. Budget and target changes are not listed and Google gives no percentage, but large jumps still disturb results, so judge nothing right after them either.
+- **Learning resets** (judge nothing right after): Google lists these triggers for the Learning status: a new or reactivated bid strategy, campaigns, ad groups or keywords added to or removed from the strategy, and a significant change to the conversion goals. Google states that changes to budgets, targets, creatives or targeting settings never trigger Learning status and take effect in the next auction; performance then adjusts over the conversion cycle. Google advises against several target changes within one conversion cycle, so judge nothing right after a target change either.
 
 ## 4. Queries and negatives
 
