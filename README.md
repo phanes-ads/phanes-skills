@@ -14,6 +14,12 @@ They turn a general-purpose AI agent into a careful ad-account analyst: it works
 
 > These skills guide an AI model, so answers can vary between runs and models. Review every recommendation before you act on it. They are not a substitute for Phanes' deterministic engine (see the end of this file).
 
+## What is behind these skills
+
+These are not generic tips. The skills carry a **selected part of the knowledge Phanes is built on**: the Phanes Google Ads and Meta Ads expert knowledge base, meaning practitioner rules about what delivers conversions, what wastes budget and which tactics raise quality. It is combined with the platforms' official documentation, which we checked on 21 December 2026.
+
+You get the method for free. In the full product, the whole knowledge base, a deterministic rule engine that applies it to your live account, and approval-gated execution are included. See [Phanes](https://getphanes.com/?utm_source=github&utm_medium=readme&utm_campaign=phanes-skills).
+
 ## What is inside
 
 | Skill | Use it to |

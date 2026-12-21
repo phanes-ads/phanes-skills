@@ -14,6 +14,12 @@ Skille zamieniają ogólnego agenta AI w ostrożnego analityka kont reklamowych.
 
 > Skille prowadzą model AI, więc odpowiedzi mogą się różnić między uruchomieniami i modelami. Każdą rekomendację sprawdź, zanim ją zastosujesz. Nie zastępują deterministycznego silnika Phanesa (patrz koniec pliku).
 
+## Co stoi za tymi skillami
+
+To nie są ogólne porady. Skille zawierają **wybraną część wiedzy, na której zbudowany jest Phanes**: ekspercką bazę wiedzy Phanesa o Google Ads i Meta Ads, czyli praktyczne reguły o tym, co dowozi konwersje, co marnuje budżet i jakie taktyki podnoszą jakość. Połączyliśmy ją z oficjalną dokumentacją platform, którą sprawdziliśmy 21 grudnia 2026.
+
+Metodę dostajesz za darmo. W pełnym produkcie jest cała baza wiedzy, deterministyczny silnik reguł, który stosuje ją na Twoim działającym koncie, oraz wykonywanie zmian po Twojej zgodzie. Zobacz [Phanes](https://getphanes.com/?utm_source=github&utm_medium=readme&utm_campaign=phanes-skills).
+
 ## Co jest w środku
 
 | Skill | Do czego służy |
