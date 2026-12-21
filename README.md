@@ -129,7 +129,7 @@ Examples to start with:
 
 ## Limits
 
-- Platforms change their rules and interfaces often. Platform facts in the skills were checked against the official Google Ads and Meta help pages on 21 December 2026. Some Meta help pages cannot be read automatically, so a few Meta details rest on quoted search excerpts of those pages; where a rule is practice rather than documented, the skills say so. Verify anything that decides money in the current help pages.
+- Platforms change their rules and interfaces often. These skills combine Phanes' own practice and knowledge with the platforms' official documentation. The platform-specific facts (limits, minimums, definitions) were checked against the official Google Ads and Meta help pages on 21 December 2026. Where a rule is Phanes practice rather than documented platform behavior, the skills say so. Verify anything that decides money in the current help pages.
 - The skills cannot see your account on their own and cannot monitor it over time.
 - They give advice produced by an AI model. They are not legal, tax or financial advice.
 

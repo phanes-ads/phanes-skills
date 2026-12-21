@@ -24,7 +24,7 @@ Budget type also matters: an ad set without its own budget under a campaign budg
 - **How high is too high for frequency?** There is no universal ceiling. Frequency matters only together with CTR, cost per result and reach growth.
 - Do not edit budget, creatives or audience during learning.
 - **Protect new campaigns:** do not pause or cut a new ad set in its first days, whatever the early numbers say.
-- **Learning limited** is information about event volume, not proof that the ad set is bad. Repair ladder: (1) raise the budget moderately; (2) if there is still no improvement after about a week, optimize for an earlier, more frequent event (for example add to cart instead of purchase); judge each step after 2-3 days. Never switch a limited ad set off by hand without trying the ladder.
+- **Learning limited** is information about event volume, not proof that the ad set is bad. Meta names these causes: small audience, low budget, low bid or cost control, high auction overlap, an infrequent optimization event, too many ads at once. Its documented fixes: combine ad sets, widen the audience, raise the budget, raise the bid or cost control, choose a more frequent event. Repair ladder: (1) raise the budget moderately; (2) if there is still no improvement after about a week, optimize for an earlier, more frequent event (for example add to cart instead of purchase); judge each step after 2-3 days. Never switch a limited ad set off by hand without trying the ladder.
 
 ## 4. Structure and funnel
 
@@ -37,7 +37,7 @@ Budget type also matters: an ad set without its own budget under a campaign budg
 
 ## 5. Creative and frequency
 
-- **These flags are a preview, not a verdict.** "Creative limited" and "creative fatigue" are Ads Manager recommendations (not delivery statuses) saying cost per result may be higher because the creative was shown too many times; Meta publishes no numeric threshold. Decide on CTR, frequency and results together.
+- **Delivery statuses are a preview, not a verdict.** Meta documents "Creative limited" (cost per result higher than your earlier ads but under twice as high) and "Creative fatigue" (twice as high or more) as Delivery statuses, shown when the audience has seen the same creative too many times; the feature applies only to ad sets with a single creative. Meta's own advice is to add a materially different ad, widen the audience or try Advantage+ creative, and keeping the original ad active may maximize results. Decide on CTR, frequency and results together. Decide on CTR, frequency and results together.
 - **Creative age alone is not a signal.** Only metrics count.
 - Worn creative (CTR falling, cost per result rising, frequency high): add a **new or significantly changed** ad rather than editing the old one. Do not duplicate the same creative across ad sets.
 - **First move is to pause the weakest ads.** The weakest are not only the ones with falling CTR: check conversion value, ROAS and cost per result. If an ad still meets the goal, keep it.
