@@ -27,7 +27,7 @@ Platform details change. When a number or a rule matters for a decision, confirm
   | Conversions in the last 30 days | Sensible direction |
   |---|---|
   | Very few (below roughly 15) | Build volume: maximize clicks, or maximize conversions with a micro conversion as temporary fuel. No target yet. Fix tracking and structure first. |
-  | Roughly 15 or more, stable | Maximize conversions (or conversion value) without a target; set a target only after one or two conversion cycles on it. Google documents about 15 conversions in 30 days as the minimum for target ROAS on Search and Shopping. |
+  | Roughly 15 or more, stable | Maximize conversions (or conversion value) without a target; set a target only after one or two conversion cycles on it. Google documents at least 15 conversions in the last 30 days for target ROAS on Search and Shopping; target CPA has no required minimum, but Google recommends about 30 conversions over the evaluation period. |
   | Enough for stable weekly results | Target CPA or ROAS, adjusted in small steps. |
 
 - A target CPA or ROAS is an average goal, not a cap.
@@ -36,34 +36,34 @@ Platform details change. When a number or a rule matters for a decision, confirm
 - Budget-limited and on target: add budget, keep the target. Off target: do not add budget.
 - Not budget-limited: the target is the lever.
 - A strategy without a target spends the full budget; actual cost or return floats.
-- Enhanced CPC behaves like manual bidding; move to Smart Bidding if data allows.
+- Enhanced CPC is no longer available for Search and Display (since the week of 31 March 2025); campaigns that were not migrated behave like manual CPC. Move to Smart Bidding if data allows.
 - Do not set bid limits on target CPA or ROAS outside portfolio strategies.
 - Phone calls: if call reporting is turned off, calls stop counting as conversions, which can starve strategies that depend on them; choose the strategy deliberately.
 
 ## Budget
 
-- Google does not publish a minimum daily budget. Read the "limited by budget" status and the recommended budget instead of hunting for a threshold.
+- No official minimum daily budget turned up in Google help pages. Read the "limited by budget" status and the recommended budget instead of hunting for a threshold.
 - A conversion-based campaign that is limited by budget while on target is a signal to add budget.
 - Do not rely on impression share alone to size a budget.
 
 ## Negatives and search terms
 
-- Add negatives from the client interview and Keyword Planner, including misspellings (the system treats variants as different words).
+- Add negatives from the client interview and Keyword Planner, including plurals, close variants and synonyms (negatives already cover casing and misspellings, not those).
 - Review weekly on high-volume campaigns, at least every two weeks elsewhere.
-- Display and app inventory: exclude app categories unless you advertise an app.
+- Display: exclude individual apps through placement exclusions unless you advertise an app (an official app-category exclusion was not found).
 - A valuable query missing from the structure should be added as a keyword.
 
 ## Performance Max
 
-- Build asset groups from the product tree of the site. Signals are optional but help; fill search themes generously.
+- Build asset groups from the product tree of the site. Audience signals are suggestions that guide the AI, not restrictions; fill search themes generously.
 - Exclude brand through brand exclusions and negatives; consider "new customers only" when it matches the goal.
 - Compare cost per conversion with brand Search: similar means no action; if PMax is pricier, constrain it and keep brand Search unthrottled.
 - Put top products in their own campaign by scale, conversions or ROAS so they are not averaged with weak ones.
-- PMax learns longer than Search. Do not judge it at Search tempo. Experiments run for weeks.
+- Do not judge PMax at Search tempo. Google recommends experiments of 4 to 6 weeks or more (the first 7 days are excluded) and says learning typically takes 7 to 14 days.
 
 ## Creative
 
-- Responsive search ads: use the full headline and description capacity; keep at least two ads rated Good or better per ad group (Google allows three). Pin only the brand name when pinning is needed.
+- Responsive search ads: use the full headline and description capacity; keep at least two ads rated Good or better per ad group (Google allows three enabled; it recommends at least two, each with a unique final URL). Pin only the brand name when pinning is needed.
 - Complete the assets: sitelinks, callouts, images, phone number.
 - Evaluate ads after two to three weeks.
 - Ad Strength is a hint on completeness, not a reason to pause an ad.

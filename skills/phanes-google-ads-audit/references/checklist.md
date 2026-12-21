@@ -24,7 +24,7 @@ Each item: what to look at, what a problem looks like, what to do.
 - **Fragmentation.** Many campaigns on near-identical keywords with tiny budgets scatter data and create "zombie" campaigns (traffic without sales). Merge them; brand stays separate.
 - **Cross negatives** between Search campaigns (phrase). Brand excluded from generic and Performance Max campaigns, but keep your own brand campaign running if competitors bid on your brand.
 - **Networks.** Search campaigns: Display off (run Display as its own campaign).
-- **Location.** "Presence" only when the business serves people physically there; otherwise broad "presence or interest" is the recommended default.
+- **Location.** "Presence or interest" is the default and recommended option; use "Presence" only when the business serves people physically there. Location exclusions are always presence-based.
 
 ## 3. Bidding and budget
 
@@ -34,28 +34,28 @@ Each item: what to look at, what a problem looks like, what to do.
 - **Budget limited:** if CPA or ROAS is on target, more budget is reasonable and the target stays. If CPA is above target or ROAS below, do not add budget.
 - **Budget not limiting:** the target is the lever (loosen for volume, tighten for efficiency).
 - **No target at all:** maximize conversions or value spends the whole budget; actual CPA or ROAS floats with it.
-- **Enhanced CPC** behaves like manual bidding now; consider moving to Smart Bidding if there is enough data.
+- **Enhanced CPC** is no longer available for Search and Display (since the week of 31 March 2025); campaigns that were not migrated behave like manual CPC. Consider Smart Bidding if there is enough data.
 - **Bid limits** are not available with target CPA or ROAS outside portfolio strategies.
-- **Learning resets** (judge nothing right after): changing the bid strategy, a large budget change, changing the conversion action, adding many keywords at once, pausing for a week or more.
+- **Learning resets** (judge nothing right after): Google lists these triggers for the Learning status: a new or reactivated bid strategy, campaigns, ad groups or keywords added to or removed from the strategy, and a significant change to the conversion goals. Budget and target changes are not listed and Google gives no percentage, but large jumps still disturb results, so judge nothing right after them either.
 
 ## 4. Queries and negatives
 
 - **Search terms report works both ways.** A valuable query missing from the structure should be added. A query with many clicks and no conversions is a candidate to exclude. Judge by CPC, click volume, conversions and cost per conversion. Query length is not a criterion.
-- **Negatives hygiene.** Review weekly for high-volume campaigns, at least every two weeks otherwise. Include misspelling variants (the system treats them as different words). In Display and app inventory, exclude app categories unless you advertise an app.
+- **Negatives hygiene.** Review weekly for high-volume campaigns, at least every two weeks otherwise. Negatives already cover casing and misspellings, but not plurals, close variants or synonyms; add those yourself. In Display, exclude individual apps through placement exclusions unless you advertise an app.
 - **Sudden drop?** Check the negative lists first: a valuable query may have been excluded. Review them fully after taking over an account.
 
 ## 5. Performance Max
 
 - Brand excluded through brand exclusions and negatives; consider "new customers only" when that matches the goal.
 - Compare cost per conversion of PMax and brand Search. Similar cost: no action. PMax pricier: constrain PMax toward Search, keep brand Search unthrottled.
-- Top products separated from weak ones; asset groups follow the product structure; audience signals are optional but help; add many search themes.
-- PMax learns slower than Search: do not judge it on a Search timeline. Experiments need weeks, not days.
+- Top products separated from weak ones; asset groups follow the product structure; audience signals are suggestions that guide the AI, not restrictions; add many search themes.
+- Do not judge PMax on a Search timeline. Google has no official statement that it learns slower, but it recommends experiments of 4 to 6 weeks or more (the first 7 days are excluded from results) and learning typically takes 7 to 14 days.
 
 ## 6. Creative
 
-- Responsive search ads: more headlines and descriptions give more combinations; keep at least two ads rated Good or better per ad group (Google allows three enabled). Pin sparingly (pinning can lower performance).
-- Ad Strength is a hint on completeness, not a ranking factor. Do not pause an ad because of it; results decide.
-- Assets: sitelinks (needs at least two to serve; more is better), callouts, images, phone.
+- Responsive search ads: more headlines and descriptions give more combinations; keep at least two ads rated Good or better with unique final URLs per ad group (Google allows three enabled). Pin sparingly (pinning can lower performance).
+- Ad Strength is feedback on completeness; Google says it is not used for Ad Rank, Quality Score or eligibility to serve. Do not pause an ad only because of it; results decide.
+- Assets: sitelinks (at least two on desktop and two on mobile are needed to show; Google recommends at least six with descriptions for high-volume campaigns), callouts, images, phone.
 - Test ads for two to three weeks before disabling variants; earlier is deciding on noise.
 
 ## 7. Evaluation windows (when it is fair to judge)

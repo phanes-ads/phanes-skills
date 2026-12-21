@@ -9,7 +9,7 @@ Platform details change. When a rule or number matters for a decision, confirm i
 - The funnel must be monotonic: more views than add-to-carts, more add-to-carts than purchases. Violations mean double counting or a mis-wired event.
 - Purchase campaigns: only purchases are results. ROAS campaigns are judged on ROAS over about a month.
 - After a fix wait 2-3 days before trusting numbers.
-- Attribution default is 7-day click plus 1-day view. Meta shows modeled conversions and view-through, so it will show more than GA4.
+- Attribution default is 7-day click plus 1-day view; 28-day click and 7-day view are no longer offered in the ad set setting. Meta shows modeled conversions and view-through, so it will show more than GA4.
 
 ## Structure
 
@@ -23,7 +23,7 @@ Platform details change. When a rule or number matters for a decision, confirm i
 
 ## Budget and learning
 
-- Always a significant edit that restarts learning: optimization event, targeting, creative, adding an ad, a pause of a week or more.
+- Significant edits that restart learning (documented by Meta): pausing the ad set and changing the optimization event, audience or creative; bid strategy or budget changes may count depending on size (no fixed threshold published). Adding an ad or a long pause is treated as a restart in practice, not as a documented rule.
 - Budget and bid changes reset depending on size. Meta gives no percentage; keep moves moderate and give the ad set time.
 - New campaign protection: do not pause or cut it in its first days.
 - Learning limited ladder: raise budget moderately; if no improvement after about a week, optimize for an earlier event (for example add to cart instead of purchase); judge each step after 2-3 days; do not switch it off by hand.

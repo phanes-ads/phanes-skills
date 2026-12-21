@@ -5,7 +5,7 @@
 - Compare Pixel events to site analytics: views, add to cart, checkout, purchase. The hierarchy must be logical (never more checkouts than product views, never more purchases than add-to-carts).
 - Pixel plus Conversions API: both on, deduplicated. Otherwise purchases are double counted.
 - Event match quality Good or Great; standard events present.
-- Default attribution is 7-day click plus 1-day view. A gap versus GA4 is expected (view-through, modeled conversions, click-day vs conversion-day crediting). Explain before blaming.
+- Default attribution is 7-day click plus 1-day view (the ad set setting also offers 1-day click, 1-day click or view, and 7-day click or 1-day view; 28-day click and 7-day view are no longer offered there). A gap versus GA4 is expected (view-through, modeled conversions, click-day vs conversion-day crediting). Explain before blaming.
 - After fixing tracking, wait 2-3 days before trusting numbers.
 
 ## 2. Is something blocking delivery?
@@ -15,11 +15,11 @@ Budget type also matters: an ad set without its own budget under a campaign budg
 
 ## 3. Learning
 
-- Always a significant edit that restarts learning: changing the optimization event, changing targeting, changing the creative, adding a new ad to the ad set, pausing the ad set for a week or more.
+- Significant edits that restart learning (documented by Meta): pausing the ad set and changing the optimization event, audience or creative; changes to bid strategy or budget may also count depending on size, and Meta publishes no fixed threshold. In practice, adding a new ad or a long pause is also treated as a restart; this is practice, not a documented rule.
 - Depends on size: budget changes and bid strategy or cost goal changes. Meta publishes no percentage threshold; small moves usually do not reset, big ones can. "Plus 20 percent every 3 days" is an industry habit, not a platform rule.
-- **When learning ends:** an ad set typically exits learning after about 50 optimization events within 7 days of its last significant edit. Judge an ad set only after that, or after 5-7 days following an edit when it has enough results. An ad set that has been "learning limited" for well over a week is not "too early": run the repair ladder.
+- **When learning ends:** an ad set typically exits learning after about 50 optimization events since its last significant edit; Meta flags "learning limited" when it is unlikely to reach about 50 in the week after that edit. Judge an ad set only after that, or after 5-7 days following an edit when it has enough results. An ad set that has been "learning limited" for well over a week is not "too early": run the repair ladder.
 - **Wrong optimization event** (for example Lead events counted as results in a purchase campaign): read the optimization event in the ad set settings first. If it is wrong, do not tweak around it; changing it restarts learning, so plan a clean replacement ad set and let the old one wind down only after the new one has results. Catalog (dynamic) ads follow the same rule; check that the event matches the objective.
-- **Reactivating a paused ad set:** pausing for less than a week does not reset learning, so a short pause is not a reason to keep it off. Judge it after the normal window rather than on the first day's numbers.
+- **Reactivating a paused ad set:** Meta lists pausing an ad set as a significant edit without stating a duration; in practice a short pause often does not restart learning (unconfirmed), so a short pause is not a reason to keep it off. Judge it after the normal window rather than on the first day's numbers.
 - **Shared campaign budget:** you cannot steer by moving ad set budgets. Steer by creatives, by pausing clearly weak ad sets after a fair window, or by splitting into separate campaigns when the objective truly differs.
 - **How high is too high for frequency?** There is no universal ceiling. Frequency matters only together with CTR, cost per result and reach growth.
 - Do not edit budget, creatives or audience during learning.
@@ -37,7 +37,7 @@ Budget type also matters: an ad set without its own budget under a campaign budg
 
 ## 5. Creative and frequency
 
-- **Delivery statuses are a preview, not a verdict.** "Creative limited" and "creative fatigue" mean cost per result rose versus earlier ads. Decide on CTR, frequency and results together.
+- **These flags are a preview, not a verdict.** "Creative limited" and "creative fatigue" are Ads Manager recommendations (not delivery statuses) saying cost per result may be higher because the creative was shown too many times; Meta publishes no numeric threshold. Decide on CTR, frequency and results together.
 - **Creative age alone is not a signal.** Only metrics count.
 - Worn creative (CTR falling, cost per result rising, frequency high): add a **new or significantly changed** ad rather than editing the old one. Do not duplicate the same creative across ad sets.
 - **First move is to pause the weakest ads.** The weakest are not only the ones with falling CTR: check conversion value, ROAS and cost per result. If an ad still meets the goal, keep it.

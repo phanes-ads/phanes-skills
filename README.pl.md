@@ -129,7 +129,7 @@ Przykłady na start:
 
 ## Ograniczenia
 
-- Platformy często zmieniają zasady i interfejsy. Skille były ostatnio sprawdzane w grudniu 2026. To, co decyduje o pieniądzach, zweryfikuj w aktualnej pomocy Google Ads lub Meta.
+- Platformy często zmieniają zasady i interfejsy. Fakty o platformach w skillach sprawdzono z oficjalnymi stronami pomocy Google Ads i Meta 21 grudnia 2026. Część stron pomocy Mety nie daje się odczytać automatycznie, więc kilka szczegółów Mety opiera się na cytowanych fragmentach tych stron z wyszukiwarki. Tam, gdzie reguła jest praktyką, a nie zapisem dokumentacji, skille to zaznaczają. To, co decyduje o pieniądzach, zweryfikuj w aktualnej pomocy.
 - Skille nie widzą Twojego konta same z siebie i nie monitorują go w czasie.
 - Dają porady wygenerowane przez model AI. To nie jest porada prawna, podatkowa ani finansowa.
 

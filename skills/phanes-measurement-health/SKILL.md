@@ -33,7 +33,7 @@ Compare the platform against the site analytics for the same period: sessions, p
 - Event match quality: aim for Good or Great. The strongest signals are email and phone (hashed), country, and IP together with user agent, sent from both browser and server.
 - Standard events present and named correctly; custom events only where no standard one fits.
 - Purchase campaigns count purchases as results; do not count leads there.
-- Attribution default is 7-day click plus 1-day view. There is no 28-day window. Some conversions of users who declined tracking are modeled, so Meta shows more than GA4.
+- Attribution default is 7-day click plus 1-day view. The 28-day click and 7-day view windows are no longer offered in the ad set setting. Some conversions of users who declined tracking are modeled, so Meta shows more than GA4.
 - Lead campaigns: the strongest setup teaches Meta from CRM stages rather than from the form submit.
 
 ## Step 4: Explain the gap before blaming tracking
