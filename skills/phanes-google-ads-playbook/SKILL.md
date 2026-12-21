@@ -25,7 +25,7 @@ Practical guidance for people who run Google Ads. Answer in the user's language.
 - **Maintain negatives on a schedule,** and check them first when performance suddenly drops.
 - **Protect brand from PMax and generic campaigns,** but keep your own brand campaign running if competitors bid on your name.
 - **Test with discipline:** one variable, enough time, then decide.
-- **Wait before judging.** Keywords need about a month, bid and budget changes 5-7 days, ads 2-3 weeks.
+- **Wait before judging.** Keywords need about a month, budget changes about a week, bid target changes about two weeks, ads 2-3 weeks.
 
 ## What usually does not work
 

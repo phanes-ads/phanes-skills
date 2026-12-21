@@ -24,14 +24,21 @@ You get the method for free. In the full product, the whole knowledge base, a de
 
 | Skill | Use it to |
 |---|---|
+| `phanes-start-here` | Entry point: which skill to use, which reports to export, the answer standard |
 | `phanes-google-ads-audit` | Audit a Google Ads account from your exports: findings, evidence, ONE next step |
 | `phanes-meta-ads-audit` | Audit a Meta Ads account: delivery, learning, structure, creative, frequency |
 | `phanes-measurement-health` | Check whether your conversion numbers can be trusted (Google and Meta) |
 | `phanes-google-ads-playbook` | Ask what works, what wastes money, how to structure, bid, test and fix |
 | `phanes-meta-ads-playbook` | Ask what delivers conversions, how to handle learning, fatigue, audiences |
+| `phanes-google-ads-lever-order` | What to fix first on Google Ads: the ladder, pairs never to change together, when to stop |
+| `phanes-meta-ads-troubleshooter` | Symptom-first diagnosis for Meta: rising cost, falling CTR, no delivery, learning limited |
+| `phanes-ad-scenarios` | Ordered plans for situations: sale, takeover, junk leads, new shop, tracking broke, scaling |
+| `phanes-cross-platform-budget` | Splitting budget between Google and Meta, one source of truth, no double counting |
 | `phanes-safe-account-changes` | A strict procedure for changing anything on a live account |
 
 Each skill is a folder with a `SKILL.md` and, where useful, a `references/` folder with the detail. Every skill answers in the language you write in.
+
+Answer quality is checked on synthetic accounts with planted problems; see [evals](evals/README.md).
 
 ## Install
 

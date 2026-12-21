@@ -96,7 +96,83 @@ Platform details change. When a number or a rule matters for a decision, confirm
 | Subject | Wait at least |
 |---|---|
 | Keyword | about 30 days |
-| Bid, budget or conversion goal change | 5-7 days |
+| Budget change | about 5-10 days; bid target change about 2 weeks (one to two conversion cycles); conversion goal change: wait for the conversion lag |
 | Ads | 2-3 weeks |
 | New campaign | 10-14 days (7-10 with history) |
 | Negative keyword | immediate |
+
+## More tactics (Phanes)
+
+**Measurement and leads**
+- **Google Ads cannot see lead quality on its own.** Ask the client to connect the CRM (offline conversion import or enhanced conversions for leads) before you optimize anything on a lead account; treat it as the goal even when it is hard to set up.
+- **Measure lead stages with the "Qualified lead" and "Converted lead" goals,** which replaced "Imported leads". Do not select goals from several funnel stages at once for one campaign's optimization.
+- **Upload offline conversions at least daily, or on a steady schedule.** A click ID conversion can be imported up to 90 days after the click; the conversion action must exist before the click happens. Late or irregular uploads starve bidding.
+- **Pick an optimization conversion that usually happens within about a week of the ad interaction,** and protect lead forms with reCAPTCHA, double opt-in or server-side validation.
+- **On Search, add a multiple-choice qualifying question to the lead form and mark the answers that mean a good lead.** Google then labels those submissions as qualified and can feed them to the "Qualified lead" goal. The form needs a privacy policy link and conversion-based bidding.
+- **Prefer the Google Ads tag as the primary conversion over a GA4 import (practice).** If no primary works but a secondary does (for example add to cart), either promote it temporarily or add a new primary that matches the client's real goal.
+- **Most settings are shared; what differs is the conversion goal and its value.** Do not invent a different account architecture for leads; change what is counted and how it is valued.
+
+**Bidding**
+- **Report values on the existing conversion action and in every campaign that shares it, keep Target CPA running for one to two more conversion cycles, and do not mark new actions primary right away.** Set the first ROAS target from the last four weeks of actual ROAS, leaving out the conversion-delay days. Once on value bidding, do not move back to count bidding without a strong reason.
+- **Set the first target CPA or ROAS near what the campaign actually achieved recently, slightly on the generous side, then tighten in steps.** A first target taken from the business plan instead of the account's results usually throttles delivery.
+- **Maximize conversions or conversion value without a target is a valid long-term choice, not only a starting step.** Add a target when there is enough data and an economic requirement (a maximum cost per lead, a minimum return).
+- **On Manual CPC, start from Keyword Planner or the average CPC of similar keywords in the account, a little above it, then move to what results justify.** Never leave the user guessing a bid.
+- **When a relevant keyword or query is expensive, adjust the bid target rather than cutting the keyword.** Under Smart Bidding, judge cost at campaign level; cutting individual relevant keywords for cost removes volume the algorithm was buying on purpose.
+
+**Keywords, match types and negatives**
+- **Exclude a query because it does not fit the offer, at once and regardless of cost or conversions.** Keep a relevant query even without conversions under conversion bidding; Smart Bidding already prices it. Build the negative list by matching the query's meaning against the site's offer together with its statistics, never from the cost table alone.
+- **Before excluding a relevant query that costs far more than average, try giving it its own ad group or campaign with its own budget and target.** Exclusion is the last resort for a query that fits the offer.
+- **Under Smart Bidding, a keyword with no conversions is usually not a pause candidate; look at CTR, CPC and traffic quality in GA4 instead.** Exception: a keyword that has spent several times the target cost with nothing to show. On Manual CPC, judge it after a reasonable number of clicks.
+- **Broad match fits a campaign with conversion bidding, a negative list and trustworthy measurement.** Stay on exact or phrase when the goal is visibility or target impression share, on a tight budget, in tests, or when lowering CPC. For lead gen, fix form validation and value raw vs qualified leads before widening.
+- **Do not test broad match in a budget-limited campaign.** A capped budget hides the effect of wider matching; lift the cap for the test.
+- **Quality Score does not depend on match type; do not use it to reject wider matching or to pause a keyword.**
+- **Keep variants of the same keyword together.** Splitting by match type fragments data and needs negatives to route traffic, which go stale.
+- **Start from the site's category tree (it becomes the ad group structure), ask the client what they want to appear for, size it with Keyword Planner, then add Google autocomplete ideas (and look at competitor ads while there) and GA4 data if available.** Give the highest-volume themes their own ad groups and budget first.
+
+**Structure and budget**
+- **One campaign for what shares a budget and a goal; one ad group for what shares a landing page and a creative theme.** Group by user intent first, volume second; merge thin groups that share an intent. Brand and generic are never merged.
+- **Give the merged campaign the combined budget (and a target that fits the combined results) of the campaigns it replaced.** Otherwise the merge looks like a drop in volume that is really a budget cut.
+- **Shift budget from a more expensive campaign to a cheaper one only when both chase the same goal at the same funnel stage.** Comparing a prospecting campaign with remarketing or brand on cost per conversion moves money in the wrong direction.
+- **You do not need to cut the campaign that underspends; raise the one that is limited and performing.** An underspending campaign is not costing the unused money.
+- **A campaign with a handful of conversions is not ready for a budget push.** Check for overlap with your own campaigns and stronger competition, wait for more data, and consider a temporary micro conversion as fuel.
+- **Keep the brand campaign funded and never judge it by conversions.** Brand protects traffic you already earned; judge it on impression share, CTR, CPC and cost.
+- **Follow the client's naming convention if there is one; always include the campaign type in the name (for example [search], [pmax], [dgen], [yt]).**
+- **Keep one goal per campaign and do not run campaigns that optimize for nothing,** except YouTube reach or view campaigns that are meant for awareness.
+- **With a small budget, advise against awareness campaigns; they achieve little.** Before recommending video or Demand Gen, make sure the client has the creative: vertical and horizontal video, images in several sizes.
+
+**Performance Max**
+- **Do not propose PMax when the client needs:** a reach or visibility goal, a single channel, full placement transparency, control of specific audiences, hourly scheduling, a budget split per channel, or one creative format only.
+- **Launch PMax alongside existing campaigns; do not switch off Search for it.** An identical exact-match Search keyword is preferred over PMax for that query; otherwise Ad Rank decides.
+- **In PMax turn off automatically created assets and final URL expansion by default, and turn them on only deliberately with the client's agreement.** If you supply no video, Google generates one from your assets; supply your own if quality matters.
+- **Let PMax keep brand terms at launch; once you have a separate brand campaign and PMax keeps taking brand traffic after the first weeks, exclude the brand in PMax (brand exclusions plus an account-level negative list).** Add negatives in PMax only for irrelevant intent, not for cost.
+- **Consider excluding, before data, placement types that mostly bring accidental clicks for a non-kids business, such as games and children's content (practice; check the exclusion options Google currently offers).** Exclude other placements only on clear data and with the latest days left out (PMax conversions arrive late). Never exclude a main Google property such as youtube.com as a whole without checking engaged-view conversions. Do not price placements in money when the report shows only impressions.
+- **Add first-party lists (buyers, customers) and a custom segment built from the search phrases and websites typical of the client's customers.** Signals are suggestions; they speed up learning, they do not restrict reach.
+- **A small budget does not rule PMax out; warn that learning will be slower, then read the "limited by budget" status as the basis for any raise.**
+
+**Shopping and feed**
+- **Treat the product feed as the first optimization lever:** titles and descriptions as the category usually writes them, current price and availability, complete identifiers, rating, shipping and sale price data, and custom labels (best sellers, margin bands) for segmentation. Fix disapproved products that carry most of the sales first.
+- **Before excluding a product, check its listing: title, image, and price against competitors.** Exclude it only when the listing is sound and it still does not sell.
+- **First split by product category, then carve out strong vs weak sellers, high vs low margin, and the products that drive volume.** Start with volume, add targets and finer segments once the first results show the split.
+
+**Demand Gen, video, app**
+- **Do not compare Demand Gen cost per conversion with Search.** Judge it against the goal it was set up for (conversions, value, clicks or YouTube engagement). Demand Gen is the natural choice for reaching new people with a new offer.
+- **Change nothing during initial learning, change the target in small weekly steps afterwards, and collect a meaningful number of conversions before judging a change.** View-through conversion optimization is on by default in new Demand Gen campaigns, so those conversions feed bidding.
+- **Since the week of 1 December 2026, Display in Demand Gen is controlled in each ad group's channel controls, not in the campaign network settings.** Check the ad group level when Display traffic shows up unexpectedly.
+- **Judge video ads with attention, branding, connection, direction: show the brand early and throughout, and use sound to reinforce it.** Test creatives in a video experiment where the creative is the only variable.
+- **Do not run several App campaigns for the same app in the same location, and avoid changes before the campaign has gathered its first sizeable batch of conversions.**
+
+**Local, AI surfaces, DSA**
+- **There is no separate local campaign type: local ads run through Performance Max with store goals and through Search.** Give a store-goals campaign at least a month. Store visits and local actions land in "All conversions" by default and can be included in bidding.
+- **Existing Search, Shopping and PMax campaigns are eligible for ads in AI Overviews and AI Mode automatically, in the supported English markets; no new campaign is needed.** Check Google's current market list before promising it.
+- **Google moves campaigns using Dynamic Search Ads to AI Max automatically from February 2027; do not set up new DSA.**
+- **If you run broad match or AI Max, set the guard rails rather than switching it off at the first odd query:** exclude irrelevant queries regularly, configure text guidelines (no prices, banned words, no competitor names) and use URL exclusions to keep traffic on the right pages.
+
+**Remarketing**
+- **Create site lists (all visitors short and long window, cart abandoners or key pages, buyers over a long window) and attach them to Search as observation and to PMax as signals.** Never attach lists in targeting mode to the main Search campaigns (it cuts off new customers) and do not set manual list bid adjustments under Smart Bidding. Exclude buyers from acquisition campaigns when the product is bought once. List-size minimums differ by network; check Google's current help.
+
+**Seasons, tests, recommendations**
+- **In peak season keep working: exclusions, bid and target changes and budget changes are all allowed.** Compare against a mix of last year and the last three months, not one alone.
+- **During an experiment do not add negatives, do not touch the target and do not restrict delivery in either arm; leave early swings alone.** Pause losing variants instead of removing them. No account is too small to test; let the platform's significance decide, and run at least four weeks.
+- **Switch off auto-apply for automatically created assets (dynamic sitelinks, callouts, structured snippets, images, business names, logos) and for budget and target raises; usually keep seller ratings, longer headlines and automatic locations, and ad rotation optimization.** Removing redundant keywords can stay on. Auto-apply is set for the whole account, so review before enabling.
+- **The recommendations most worth acting on point to a better bid strategy, campaigns missing keywords, and ad groups missing ads.** Read the rest; never apply them blindly.
+- **Google treats manual and dynamic images as equally eligible; supply your own if brand control matters, not because they win the auction.**

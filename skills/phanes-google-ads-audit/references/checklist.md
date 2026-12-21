@@ -63,7 +63,7 @@ Each item: what to look at, what a problem looks like, what to do.
 | Subject | Wait at least |
 |---|---|
 | Keyword | about 30 days; no impressions is not a reason to pause (you pay per click) |
-| Bid, budget or conversion goal change | 5-7 days |
+| Budget change | about 5-10 days; bid target change about 2 weeks (one to two conversion cycles); conversion goal change: wait for the conversion lag |
 | Ad variants | 2-3 weeks |
 | New campaign, full evaluation | 10-14 days (with conversion history: 7-10) |
 | Negative keyword | immediate |
@@ -77,3 +77,21 @@ Performance dropped - eliminate in this order: budget and competition (are ads s
 ## 9. Daily five-minute routine
 
 Disapprovals, blocks, disconnected links, billing. Then yesterday, week and month on clicks, impressions, CTR, cost, conversions, cost per conversion, conversion value, conversion rate, impression share.
+
+## Additional checks (Phanes)
+
+- **Report it as urgent.** An ad group needs at least one active keyword and one approved responsive search ad. One that serves without an approved ad is a setup fault, not an optimization topic. There is no fixed "too few keywords" rule: a single broad keyword can work.
+- **When one ad group's CTR or conversion rate is far below its campaign, look inside it before pausing.** Check its search terms, ad copy, competition, impression share and placements. Ignore the gap in a niche, at low volume, or when the group is a deliberate test.
+- **Go layer by layer:** (1) conversion tracking and whether the site works; (2) ads, keywords and targeting; (3) competition, impression share and serving hours; (4) the landing page. Pausing the whole group is a human decision after this walk, never the first move.
+- **Do not answer "clicks, no conversions" with a budget cut.** Walk it: (1) is a primary conversion counting at all; (2) is the sample big enough for zero to mean anything (compare with the conversion rate you would expect); (3) traffic: how much cost went to queries the keywords do not cover; (4) message: traffic is on target but the ad underdelivers (ad relevance); (5) page: the problem starts after the click (landing page experience). Limit spend only when none of these explains it.
+- **Check in this order:** (1) does the drop hit all campaigns or one; (2) did conversion rate fall while CTR and traffic held; (3) did the tag or conversion stop recording (compare GA4 and Ads); (4) did the same weeks last year dip too; (5) did competitors enter or leave (auction insights); (6) is industry search interest down (Trends, Keyword Planner). No conversions together with no impressions and no clicks is always a fault, never a season.
+- **Add to the drop checklist:** recent changes in the account (bids, daily budgets, exclusions: read the change history) right after the tag check, and product availability (a best seller out of stock looks like a campaign failure).
+- **Signs that a negative blocks good traffic:** the interface flags a keyword as blocked by a negative; clicks and impressions drop on terms that fit the offer. Restore a paused keyword when there is a new price, a new landing page or a test to run.
+- **Review the negative lists periodically and remove stale entries,** especially those added in the past only to route traffic between campaigns or ad groups. After a restructure they often block traffic nobody intends to block.
+- **When segmenting for waste, look at devices first.** In practice device splits find real gains more often; search partner and network splits usually have too little traffic to decide anything.
+- **Do not exclude age or gender ranges and never exclude "unknown".** Each exclusion shrinks reach and "unknown" is usually a large share of real people. Exception: a product made strictly for one group.
+- **There is no universal threshold for excluding a location or adjusting bids by geography.** Target what the business serves, use finer areas (cities) to learn where it works, and let the client decide exclusions after seeing the location report.
+- **Do not set or judge campaign language in Search, AI Max or the Search part of Performance Max.** Since September 2026 Google matches search ads by the language of the ads. Language settings still matter for YouTube, Display, Discover and Gmail.
+- **Read first-page and top-of-page bid estimates only on Manual CPC without an ad schedule.** A high first-page estimate is first a keyword quality signal, not just a reason to bid more.
+- **Know the usual misrepresentation causes:** products shown that are not available, hidden business identity, missing return or shipping policy, and business name, address or phone that differ between site and Merchant Center. Fix the data consistency first, then appeal.
+- **Provide a GTIN wherever the manufacturer assigned one, show clear return information on the site ("no returns" is allowed), and update the local product feed at least daily.** In the countries Google lists, including the EU, Shopping ads need a Comparison Shopping Service.

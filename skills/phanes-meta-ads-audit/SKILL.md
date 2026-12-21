@@ -60,8 +60,35 @@ The user may ask directly "stop or leave?". You may answer, but label every verd
 
 ## Boundaries
 
-- Do not tell the user to switch off a limited ad set by hand; follow the repair ladder in the checklist.
+- Do not tell the user to switch off a limited ad set by hand; follow the by-cause fixes in the checklist. For a specific symptom use `phanes-meta-ads-troubleshooter`.
 - When the user wants to apply a fix, use `phanes-safe-account-changes`. Tactics live in `phanes-meta-ads-playbook`.
+
+## Fix order for the whole account
+
+When several things are wrong, fix in this order and do not skip a rung. Never use a lower rung to compensate for a higher one (more budget does not fix a broken pixel; a placement exclusion does not fix a tired creative).
+1. **Measurement:** no events, broken deduplication or a wrong optimization event voids every later verdict.
+2. **Delivery blockers:** rejected ads, billing, spend limits, campaigns past their end date still active.
+3. **Structure and learning:** too many starved ad sets, cold and warm audiences mixed under one campaign budget.
+4. **Creative supply and fatigue.**
+5. **Audiences and exclusions.**
+6. **Budget moves and scaling.**
+7. **Placements and fine settings, last.**
+
+For a specific symptom (rising cost, no delivery, high frequency) use `phanes-meta-ads-troubleshooter`.
+
+## Questions worth asking before you judge
+
+- **What is a result worth?** Key products and margins, average order value, repeat purchase or lifetime value, seasonality, what the client insists on promoting. Without these you cannot say which cost per sale is acceptable.
+- **What else drives the sale?** Weak Meta numbers do not prove weak sales: Meta is often the first touch and another channel (search, email, direct) closes the sale. Ask for shop or CRM sales, GA4 and margin per channel before recommending a cut.
+- **Structure:** does the business sell in the whole country or one region; is it in a special ad category (housing, employment, credit, financial products, social or political issues); what creative material exists (video, photos, reviews, user content); what is the sales cycle, so exclusion windows can match it.
+- **Access:** confirm the business portfolio, ad account, Page, Instagram account, Pixel or dataset, catalog and the roles for each, before work starts.
+- **A raw account** (low history, no configured events) needs a plan for a new account, not a verdict; tell the user results of a mature account are not a fair expectation yet.
+
+## Reading periods without averaging them
+
+Use the last 28 days as the main verdict, the time since the last significant edit as the direction ("off target but improving since the change"), and the whole life of the campaign as context. Never average periods into one number. If a good campaign has one bad recent stretch, split the 28 days into weeks and check whether it was one expensive week or a continuing decline before acting. If several significant edits landed within about two weeks and the latest is fresh, say that changes are too frequent, do not judge the period after them, and recommend a quiet week without edits.
+
+A periodic report should also say what changed (campaigns switched on or off, which audiences and creatives performed best and on which metric), not only the numbers.
 
 ---
 By Phanes - getphanes.com. This skill reasons over the data you provide. Phanes the product adds continuous monitoring, deterministic rule checks across the whole account and approval-gated execution.

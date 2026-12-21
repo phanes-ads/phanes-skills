@@ -17,10 +17,10 @@ Practical guidance for people who run Meta Ads. Answer in the user's language.
 ## What works (and why)
 
 - **Healthy measurement first.** Pixel plus Conversions API, deduplicated, with logical event volumes. Optimizing on wrong numbers is optimizing blind.
-- **A full funnel.** Awareness and mid-funnel traffic lift the quality of sales campaigns. Never run only the bottom.
+- **A full funnel when the account is big enough.** Awareness and mid-funnel traffic can lift the quality of sales campaigns, so do not run only the bottom. A small account stays with one or two broad ad sets.
 - **Give the algorithm room for sales and leads:** campaign-level budget, Advantage+ placements, broad audience restricted only by geography. For awareness, ad set budgets so you can compare audiences and reactions.
 - **Patience in learning.** Do not edit budget, creative or audience while an ad set is learning; do not pause a new ad set in its first days.
-- **Fix "learning limited" with the ladder, not the off switch:** moderate budget raise first, then a more frequent optimization event.
+- **Fix "learning limited" by cause, not with the off switch:** consolidate similar ad sets, then a moderate budget raise, then a more frequent optimization event. If it is on target and stable, leave it.
 - **Judge creative by results, not age.** Add a new or significantly different ad when CTR falls and cost per result rises together with frequency.
 - **Pause the weakest ads first,** after checking conversion value and cost per result, not only CTR.
 - **Test in a fixed layout:** a few audiences times a few different creatives, one variable, first review after about a week.

@@ -24,14 +24,21 @@ Metodę dostajesz za darmo. W pełnym produkcie jest cała baza wiedzy, determin
 
 | Skill | Do czego służy |
 |---|---|
+| `phanes-start-here` | Punkt wejścia: który skill wybrać, jakie raporty wyeksportować, standard odpowiedzi |
 | `phanes-google-ads-audit` | Audyt konta Google Ads z Twoich eksportów: ustalenia, dowody, JEDEN następny krok |
 | `phanes-meta-ads-audit` | Audyt konta Meta Ads: dostarczanie, faza nauki, struktura, kreacje, częstotliwość |
 | `phanes-measurement-health` | Sprawdza, czy liczby konwersji (Google i Meta) można uznać za wiarygodne |
 | `phanes-google-ads-playbook` | Pytasz, co działa, co marnuje budżet, jak budować strukturę, licytować, testować i naprawiać |
 | `phanes-meta-ads-playbook` | Pytasz, co dowozi konwersje, jak radzić sobie z fazą nauki, wypaleniem kreacji i grupami odbiorców |
+| `phanes-google-ads-lever-order` | Co naprawiać najpierw w Google Ads: drabina, zmiany których nie łączyć, kiedy przestać |
+| `phanes-meta-ads-troubleshooter` | Diagnoza od objawu w Meta: rosnący koszt, spadający CTR, brak emisji, ograniczone uczenie |
+| `phanes-ad-scenarios` | Plany krok po kroku dla sytuacji: wyprzedaż, przejęcie konta, słabe leady, nowy sklep, awaria śledzenia, skalowanie |
+| `phanes-cross-platform-budget` | Podział budżetu między Google i Meta, jedno źródło prawdy, bez podwójnego liczenia |
 | `phanes-safe-account-changes` | Ścisła procedura zmieniania czegokolwiek na działającym koncie |
 
 Każdy skill to folder z plikiem `SKILL.md` i, gdy trzeba, z folderem `references/` ze szczegółami. Skille odpowiadają w języku, w którym piszesz (także po polsku).
+
+Jakość odpowiedzi sprawdzamy na syntetycznych kontach z celowo wstawionymi błędami; zobacz [evals](evals/README.md).
 
 ## Instalacja
 

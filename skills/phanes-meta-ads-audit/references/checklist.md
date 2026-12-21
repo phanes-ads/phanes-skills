@@ -19,16 +19,16 @@ Budget type also matters: an ad set without its own budget under a campaign budg
 - Depends on size: budget changes and bid strategy or cost goal changes. Meta publishes no percentage threshold; small moves usually do not reset, big ones can. "Plus 20 percent every 3 days" is an industry habit, not a platform rule.
 - **When learning ends:** an ad set typically exits learning after about 50 optimization events since its last significant edit; Meta flags "learning limited" when it is unlikely to reach about 50 in the week after that edit. Judge an ad set only after that, or after 5-7 days following an edit when it has enough results. An ad set that has been "learning limited" for well over a week is not "too early": run the repair ladder.
 - **Wrong optimization event** (for example Lead events counted as results in a purchase campaign): read the optimization event in the ad set settings first. If it is wrong, do not tweak around it; changing it restarts learning, so plan a clean replacement ad set and let the old one wind down only after the new one has results. Catalog (dynamic) ads follow the same rule; check that the event matches the objective.
-- **Reactivating a paused ad set:** Meta lists pausing an ad set as a significant edit without stating a duration; in practice a short pause often does not restart learning (unconfirmed), so a short pause is not a reason to keep it off. Judge it after the normal window rather than on the first day's numbers.
+- **Pausing and resuming is not neutral.** Meta lists pausing an ad set as a significant edit and states no duration, so treat resuming as a fresh start: watch it for about a week; if it delivers again treat it as healthy, otherwise switch it off. Prefer budget moves over repeated pause and resume cycles. To remove a weak ad, pause that ad rather than the whole ad set, and keep at least two active ads.
 - **Shared campaign budget:** you cannot steer by moving ad set budgets. Steer by creatives, by pausing clearly weak ad sets after a fair window, or by splitting into separate campaigns when the objective truly differs.
 - **How high is too high for frequency?** There is no universal ceiling. Frequency matters only together with CTR, cost per result and reach growth.
 - Do not edit budget, creatives or audience during learning.
 - **Protect new campaigns:** do not pause or cut a new ad set in its first days, whatever the early numbers say.
-- **Learning limited** is information about event volume, not proof that the ad set is bad. Meta names these causes: small audience, low budget, low bid or cost control, high auction overlap, an infrequent optimization event, too many ads at once. Its documented fixes: combine ad sets, widen the audience, raise the budget, raise the bid or cost control, choose a more frequent event. Repair ladder: (1) raise the budget moderately; (2) if there is still no improvement after about a week, optimize for an earlier, more frequent event (for example add to cart instead of purchase); judge each step after 2-3 days. Never switch a limited ad set off by hand without trying the ladder.
+- **Learning limited** is information about event volume, not proof that the ad set is bad. Meta names these causes: small audience, low budget, low bid or cost control, high auction overlap, an infrequent optimization event, too many ads at once. Its documented fixes: combine ad sets, widen the audience, raise the budget, raise the bid or cost control, choose a more frequent event. **Pick the fix by cause, not by habit:** several ad sets with similar targeting -> consolidate first; only slightly short of the weekly volume -> one moderate budget raise; narrow targeting or manual placements -> broaden; budget too small for deep events -> a more frequent event one step up (add to cart or initiate checkout, never one so shallow it loses intent). Give each step about a week and judge after 2-3 days at the earliest. Never switch a limited ad set off by hand and never "fix" it by duplicating it (a duplicate starts from zero). If it is on target and stable for a couple of weeks, leave it alone.
 
 ## 4. Structure and funnel
 
-- Never run only the bottom of the funnel. Awareness and mid-funnel traffic lift the quality of sales campaigns.
+- Do not run only the bottom of the funnel on a growing account: awareness and mid-funnel traffic can lift the quality of sales campaigns. On a small account keep it to one or two broad ad sets (a split budget starves every part).
 - Sales and leads: campaign-level budget with Advantage+ placements and audience gives the algorithm room to learn. Awareness: ad set budgets let you see results per audience and test reactions to posts and creatives.
 - Over-fragmentation: many ad sets each with too little budget to exit learning. Fewer, better-funded ad sets beat many starved ones.
 - Several ad sets on the same audience are acceptable practice; overlap alone is not a verdict. Judge by cost per result. If several compete and none exits learning, consolidate.
@@ -48,7 +48,7 @@ Budget type also matters: an ad set without its own budget under a campaign budg
 - Frequency caps only in reach or ThruPlay ad sets; do not use them to fix a worn creative.
 - Test by a fixed layout: a few audiences times a few different creatives per audience, one variable at a time, first review after a week.
 - Prefer authentic, user-style content and test it against produced creative.
-- Keep Advantage+ automatic creative enhancements off (they can alter composition, text and logo).
+- Keep Advantage+ automatic creative enhancements off by default for brand control (they can alter composition, text and logo). If you try them, test deliberately against the original ad. Meta lists them among its own fatigue suggestions, so they are an option, not a ban.
 
 ## 6. Targeting and exclusions
 
@@ -80,3 +80,15 @@ Each step has one most likely cause, so you fix one thing instead of "making it 
 2. Any errors in campaigns?
 3. Budgets as set?
 4. Results versus the objective. Switch off creatives or audiences delivering far more expensively than the rest and move budget to the efficient ones.
+
+## Additional checks (Phanes)
+
+- **Exhausted budget is not proof of efficiency.** An ad set that spends its whole budget early shows demand, not efficiency. Raise its budget only if its cost per result is within target.
+- **One campaign far costlier than its peers.** Compare it with other campaigns of the same objective in the account. Usually a creative problem, not a budget problem: swap creatives and leave the budget alone, since cutting it hides the cause. Do not apply this on a handful of results.
+- **Auction overlap is visible only in Inspect.** Audience Overlap (compare saved audiences) shows the share of shared people; the Inspect tool at ad set level shows auction overlap, where only one of your ads from the same Page enters an auction. Self-competition limits delivery without showing in cost, so look before you blame the audience. Judge same-audience ad sets by cost per result; consolidate when auction overlap limits delivery.
+- **Catalog health before catalog performance.** Open Commerce Manager diagnostics first: fix "must fix" issues (missing attributes, policy violations, image quality, categories), then "opportunity" items, and check feed upload errors. A sick feed throttles delivery before any metric explains why.
+- **Too many active conversion campaigns on a small account** split the events so every ad set stays limited and the ads overlap in the auction. Many dead or zero-delivery campaigns left active blur the account; pause them.
+- **Campaigns past their end date** still marked active clutter every report; pause them and their ad sets.
+- **Placement check order.** Before excluding a placement, check the creative fits it (9:16 for Reels and Stories, 4:5 for Feed). Do not judge Marketplace on cost per result. Do not narrow placements to one feed.
+- **Lead gen leak points.** Many form opens and few submitted leads: the form or page is broken or too long. Many leads that never answer the phone: fix the form (higher intent, qualifying questions) before the budget.
+- **Close the numbers before judging.** Leave the most recent days out of a conversion verdict. Judge an audience change on unique link CTR first and the decision to pause an ad set on cost per result about a week later.

@@ -44,7 +44,7 @@ Do not judge a campaign still inside its learning period or within a few days of
 ## Output format
 
 1. **Trust in numbers:** trusted / doubtful / broken / cannot tell, with the one reason. "Doubtful" means something looks off but is unproven; "broken" means the data itself proves a setup fault (for example duplicate primary conversion actions) even if the size of the error is unknown; "cannot tell" means data is missing.
-2. **Findings**, most valuable first. For each: what you see (quote the value), why it matters, what to do, how sure you are (proven by data / likely / thesis).
+2. **Findings**, ordered by how sure the data makes you, then by money (a small loss proven by data and easy to reverse comes before a big loss you only suspect). For each: what you see (quote the value), why it matters, what to do, how sure you are (proven by data / likely / thesis).
 3. **The ONE next step.** One action, not a list.
 4. **Not assessed:** what data was missing and how to get it.
 
@@ -58,7 +58,7 @@ Keep it short enough to read in two minutes: at most about seven findings, and m
 
 **Brand leakage into Performance Max.** Show it from the search terms data: list the brand queries served by Performance Max with their clicks, cost and conversions, and their share of that campaign's conversions. When you cannot tell whether brand traffic is incremental, say so instead of calling it "working".
 
-**Max clicks and competitor campaigns.** A competitor-term campaign on Max clicks buys clicks, not sales. With no conversions and sound tracking elsewhere, propose pausing it or moving it to a conversion-based strategy with a capped budget, as a plan for approval.
+**Max clicks and competitor campaigns.** A competitor-term campaign on Max clicks buys clicks, not sales. With no conversions, propose pausing it (a plan for approval). If measurement is doubtful or broken, note that a zero here may not be trustworthy and that a pause is the reversible, low-risk option, never a verdict: or moving it to a conversion-based strategy with a capped budget, as a plan for approval.
 
 **Fixes that change the numbers.** Demoting duplicate primary conversions will lower reported conversions and may restart bidding learning, so existing CPA and ROAS targets must be re-checked afterwards. Say this when you recommend it.
 
@@ -75,6 +75,18 @@ Keep it short enough to read in two minutes: at most about seven findings, and m
 - Do not propose a change that Google does not allow for that campaign type or resource. If unsure, say so instead of promising it.
 - When the user wants to apply a fix, switch to the `phanes-safe-account-changes` skill.
 - Depth on tactics lives in `phanes-google-ads-playbook`; depth on tracking lives in `phanes-measurement-health`.
+
+## More audit habits (Phanes)
+
+- **Ask four things before reading numbers:** has the account run before and with what goal; what counts as a conversion and how it is counted; the core metrics for the last full month; the same for the last 12 months (to see seasonality and long trends).
+- **Before campaigns, check the account basics in this order:** payment method (a failed payment stops everything), auto-tagging, linked accounts (GA4, Merchant Center), policy issues and disapprovals, user access, conversion setup, remarketing lists, then campaign types and strategies, settings, ads and audiences.
+- **Never compare conversion rate, cost per conversion or bids between accounts or clients with different conversion definitions.** A "lead" in one account can be a phone click and in another a qualified form. Establish what this account counts first.
+- **An audit lists what is set up well, not only what is wrong.** For each issue: the evidence (value or screenshot), the problem in plain words, the possible fix and the conclusion. Knowing what to keep stops the user from "fixing" working parts.
+- **Protect brand keywords, not the whole campaign that contains them.** In a pure brand campaign nothing is judged by conversions. In a campaign mixing brand and generic keywords, never pause or exclude a brand keyword for having no conversions, but judge the generic keywords and the campaign's budget and target like any generic campaign.
+- **High impression share on brand is a good sign, not a goal.** It is naturally lower when another company shares the name, or when booking portals bid on a hotel's name. Always separate impressions lost to budget (not enough money) from impressions lost to rank (quality or bid problem); they have opposite fixes.
+- **Order findings by how sure the data makes you, then by money.** A small loss proven by the data and easy to reverse comes before a big loss you only suspect. Still show everything, but say which ones are proven.
+
+For "what do I fix first" use `phanes-google-ads-lever-order`; for a situation (sale, takeover, junk leads) use `phanes-ad-scenarios`.
 
 ---
 By Phanes - getphanes.com. This skill reasons over the data you provide. Phanes the product adds continuous monitoring, deterministic rule checks across the whole account and approval-gated execution.
