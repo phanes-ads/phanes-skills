@@ -10,6 +10,8 @@ Free, open skills for AI coding and chat agents that help you audit and improve 
 
 They turn a general-purpose AI agent into a careful ad-account analyst: it works from your real data, tells you what is working and what is not, explains why, and proposes safe next steps. No invented numbers, and nothing changes in your account without your explicit approval.
 
+**Language:** English | [Polski](README.pl.md)
+
 > These skills guide an AI model, so answers can vary between runs and models. Review every recommendation before you act on it. They are not a substitute for Phanes' deterministic engine (see the end of this file).
 
 ## What is inside
@@ -134,6 +136,12 @@ Examples to start with:
 ## From skills to Phanes
 
 These skills give you the method. [Phanes](https://getphanes.com/?utm_source=github&utm_medium=readme&utm_campaign=phanes-skills) is the product behind it: a deterministic rule engine (not a black box) that audits your Google Ads and Meta Ads accounts continuously, explains every recommendation with evidence, and executes changes through the platform APIs only after you approve them, with validation before each button and a log of every change.
+
+## If these skills help you, give us a star
+
+These skills are free and they will stay free. The only thing we ask in return is a star on GitHub. It takes a second, and it helps other advertisers find them. Thank you!
+
+If you want to go further, tell us what worked and what did not in an issue, or try [Phanes](https://getphanes.com/?utm_source=github&utm_medium=readme&utm_campaign=phanes-skills).
 
 ## Contributing and feedback
 
