@@ -1,0 +1,144 @@
+<p align="center">
+  <a href="https://getphanes.com/?utm_source=github&utm_medium=readme&utm_campaign=phanes-skills">
+    <img src="assets/phanes-logo-horizontal.png" alt="Phanes" width="420">
+  </a>
+</p>
+
+# Phanes Ads Skills
+
+Free, open skills for AI coding and chat agents that help you audit and improve **Google Ads** and **Meta Ads** accounts. Made by [Phanes](https://getphanes.com/?utm_source=github&utm_medium=readme&utm_campaign=phanes-skills).
+
+They turn a general-purpose AI agent into a careful ad-account analyst: it works from your real data, tells you what is working and what is not, explains why, and proposes safe next steps. No invented numbers, and nothing changes in your account without your explicit approval.
+
+> These skills guide an AI model, so answers can vary between runs and models. Review every recommendation before you act on it. They are not a substitute for Phanes' deterministic engine (see the end of this file).
+
+## What is inside
+
+| Skill | Use it to |
+|---|---|
+| `phanes-google-ads-audit` | Audit a Google Ads account from your exports: findings, evidence, ONE next step |
+| `phanes-meta-ads-audit` | Audit a Meta Ads account: delivery, learning, structure, creative, frequency |
+| `phanes-measurement-health` | Check whether your conversion numbers can be trusted (Google and Meta) |
+| `phanes-google-ads-playbook` | Ask what works, what wastes money, how to structure, bid, test and fix |
+| `phanes-meta-ads-playbook` | Ask what delivers conversions, how to handle learning, fatigue, audiences |
+| `phanes-safe-account-changes` | A strict procedure for changing anything on a live account |
+
+Each skill is a folder with a `SKILL.md` and, where useful, a `references/` folder with the detail. Every skill answers in the language you write in.
+
+## Install
+
+A skill is just a folder. Copy the folders in `skills/` into the skills directory of your tool. Restart the tool (or start a new session) so it discovers them.
+
+First get the files:
+
+```bash
+git clone https://github.com/phanes-ads/phanes-skills.git
+```
+
+### Claude Code
+
+Personal (all projects):
+
+```bash
+mkdir -p ~/.claude/skills
+cp -r phanes-skills/skills/* ~/.claude/skills/
+```
+
+Single project: copy into `<your-project>/.claude/skills/` instead.
+
+Windows (PowerShell):
+
+```powershell
+New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
+Copy-Item -Recurse -Force .\phanes-skills\skills\* "$HOME\.claude\skills\"
+```
+
+### Cursor
+
+Personal: `~/.cursor/skills/`. Single project: `<your-project>/.cursor/skills/`.
+
+```bash
+mkdir -p ~/.cursor/skills
+cp -r phanes-skills/skills/* ~/.cursor/skills/
+```
+
+```powershell
+New-Item -ItemType Directory -Force "$HOME\.cursor\skills" | Out-Null
+Copy-Item -Recurse -Force .\phanes-skills\skills\* "$HOME\.cursor\skills\"
+```
+
+Cursor also reads the Claude and Codex skills folders, so an install for one of them is picked up by Cursor. Agent Skills support has shipped in stages; if the skills do not appear, update Cursor and check its current documentation.
+
+### OpenAI Codex
+
+Codex reads skills from `.agents/skills/` in your repository (and parent folders up to the repository root) and from `~/.agents/skills/` for personal skills.
+
+```bash
+mkdir -p ~/.agents/skills
+cp -r phanes-skills/skills/* ~/.agents/skills/
+```
+
+```powershell
+New-Item -ItemType Directory -Force "$HOME\.agents\skills" | Out-Null
+Copy-Item -Recurse -Force .\phanes-skills\skills\* "$HOME\.agents\skills\"
+```
+
+Some Codex versions and guides use `~/.codex/skills/` instead. If the skills do not show up, check the documentation for your Codex version and use the folder it names.
+
+### One command for many agents
+
+The community `skills` CLI can install a skill folder from a GitHub repository into several agents at once:
+
+```bash
+npx skills add phanes-ads/phanes-skills
+```
+
+This CLI is a third-party tool, not part of Phanes. Check its README for the agents it supports and its options before use.
+
+### Tools without skill support
+
+Open a `SKILL.md`, copy the text below the front matter into your tool's rules or instructions file (for example `AGENTS.md`, project rules or custom instructions), and attach the files from `references/` when you need the detail.
+
+## Use it with your own accounts
+
+The skills have no access to your accounts. You choose how much to give them:
+
+1. **Exports and screenshots (safest).** Export campaign, search terms and conversion reports from Google Ads or Ads Manager, or take screenshots, and give them to the agent. Nothing leaves your control.
+2. **A connector you set up yourself.** If you use an MCP server or API client for your ad platform, grant it read-only access first. Keep write access off until you trust the workflow.
+
+Never paste passwords, access tokens or API keys into a chat. The skills will not ask for them.
+
+Examples to start with:
+
+- "Audit this Google Ads export. Can I trust the conversion numbers? What is the one thing to fix first?" (`phanes-google-ads-audit`)
+- "Why is this Meta ad set spending with no results?" (`phanes-meta-ads-audit`)
+- "Ads shows 120 conversions and GA4 shows 80. Which one is right?" (`phanes-measurement-health`)
+- "What bidding strategy should this account use, and what should I test next?" (`phanes-google-ads-playbook`)
+- "My frequency is rising and results are falling. Creative or audience?" (`phanes-meta-ads-playbook`)
+
+## Principles built into every skill
+
+- **Data only.** A claim without a number from your data is marked "not provided", never guessed.
+- **No data is not a verdict.** Zero results next to doubtful tracking proves nothing.
+- **Measurement first.** If tracking is doubtful, cost per conversion and ROAS are not trusted.
+- **Honest certainty.** Each advice is labelled documented by the platform, common practice, or thesis to test.
+- **One next step.** You get the most valuable action, not a list of twenty.
+- **Safe by default.** Advice only. Changes follow `phanes-safe-account-changes`: plan, your explicit approval, one change at a time, new things paused, nothing deleted.
+
+## Limits
+
+- Platforms change their rules and interfaces often. Skills were last reviewed in December 2026; verify anything that decides money in the current Google Ads or Meta help pages.
+- The skills cannot see your account on their own and cannot monitor it over time.
+- They give advice produced by an AI model. They are not legal, tax or financial advice.
+
+## From skills to Phanes
+
+These skills give you the method. [Phanes](https://getphanes.com/?utm_source=github&utm_medium=readme&utm_campaign=phanes-skills) is the product behind it: a deterministic rule engine (not a black box) that audits your Google Ads and Meta Ads accounts continuously, explains every recommendation with evidence, and executes changes through the platform APIs only after you approve them, with validation before each button and a log of every change.
+
+## Contributing and feedback
+
+Issues and pull requests are welcome: corrections to platform facts, clearer wording, translations. Please include a link to the current official documentation for any factual correction.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
