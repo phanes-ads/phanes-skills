@@ -6,7 +6,7 @@
 
 # Phanes Ads Skills
 
-> **Tworząc Phanesa, nie robimy tylko rzeczy komercyjnych - dzielimy się też tym, czego się uczymy.** Dziś publikujemy darmowe skille do Google Ads i Meta Ads, bo wierzymy, że mogą pomóc każdemu, kto prowadzi lub audytuje kampanie reklamowe z pomocą AI. Jak będziesz mieć chwilę, zajrzyj na [getphanes.com](https://getphanes.com/?utm_source=github&utm_medium=readme&utm_campaign=phanes-skills). A jeśli to repo Ci się przyda, zostaw proszę gwiazdkę.
+> **Tworząc Phanesa, nie robimy tylko rzeczy komercyjnych - dzielimy się też tym, co może przydać się innym.** Dziś publikujemy darmowe skille do Google Ads i Meta Ads, bo wierzymy, że mogą pomóc każdemu, kto prowadzi lub audytuje kampanie reklamowe z pomocą AI. Jak będziesz mieć chwilę, zajrzyj na [getphanes.com](https://getphanes.com/?utm_source=github&utm_medium=readme&utm_campaign=phanes-skills). A jeśli to repo Ci się przyda, zostaw proszę gwiazdkę.
 
 Darmowe, otwarte skille dla agentów AI (programistycznych i czatowych), które pomagają audytować i poprawiać konta **Google Ads** i **Meta Ads**. Tworzy je [Phanes](https://getphanes.com/?utm_source=github&utm_medium=readme&utm_campaign=phanes-skills).
 
