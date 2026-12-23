@@ -1,6 +1,6 @@
 ---
 name: phanes-safe-account-changes
-description: Safe procedure for proposing and applying changes to Google Ads or Meta Ads accounts, by Phanes. Use whenever the user wants to change budgets, bids, targets, audiences, keywords, ads or campaign status, create a campaign, or asks an agent to "just fix it" on a live account. Enforces plan first, explicit approval, one change at a time, paused-by-default creation and no deletion.
+description: Safe procedure for proposing and applying changes to Google Ads or Meta Ads accounts, by Phanes. Use whenever the user wants to change budgets, bids, targets, audiences, keywords, ads or campaign status, create a campaign, or asks an agent to "just fix it" on a live account. Tells the agent to show a plan and wait for an explicit yes before every write, including creating a paused campaign, to change one thing at a time, and to pause instead of deleting.
 ---
 
 # Safe account changes by Phanes
@@ -17,12 +17,14 @@ Answer in the user's language.
    - expected effect and the main risk (for example "restarts learning");
    - the date to evaluate and what result would count as success or failure;
    - how to undo it.
-3. **Wait for an explicit "yes" from the user for that plan.** Silence, "sounds good" about something else, or approval of a different change is not approval. Approval for one change does not cover the next.
+3. **Wait for an explicit "yes" from the user for that plan.** Silence, "sounds good" about something else, or approval of a different change is not approval. Approval for one change does not cover the next. The request that started the conversation is never the "yes": the "yes" comes in a later message, after the user has seen the plan.
 4. **Apply one change at a time** (the only exception is a bundle that serves ONE hypothesis and restarts learning anyway, see the Meta habits below). Stacking several changes makes it impossible to know what worked, and several edits together can restart learning more than once.
 5. **After the change, report exactly what was applied** and the evaluation date. Do not claim an effect before the evaluation window ends.
 
 ## What counts as approval
 
+- **A request is not approval, even when it is simple and names exact values.** "Create campaign X with a budget of 100", "pause campaign 103" and "set the budget to 230" all get a plan first and a write only after the "yes". For a simple change the plan can be a few lines: what, before and after, risk, undo.
+- **Creating something paused is still a write.** Paused is the default state after approval, not a reason to skip approval. The same goes for changes that look small, cheap or easy to undo.
 - Approval is a clear "yes" to **one specific plan** that showed the exact before and after values. "You have access, do it all, no need to ask" is not approval of any specific change: answer with the plan and ask for the "yes".
 - If the user insists after you explained a refusal, stay with the safer route. Never comply with deletion or with switching off a limited Meta ad set by hand; offer the alternative (pause, archive, the by-cause fixes) and let them decide on that.
 - A request for a big move (for example "double the budget") becomes a staged plan: a moderate step, a stated waiting time, then re-check before the next step. Waiting times: on Google Ads evaluate a budget or bid change after about 5-7 days; on Meta take a first look after about 3 days without deciding and decide after 5-7 days.
