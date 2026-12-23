@@ -6,11 +6,22 @@
 
 # Phanes Ads Skills
 
+**Twój agent AI chętnie wyda Twój budżet reklamowy. Te skille uczą go najpierw sprawdzić liczby i zapytać.**
+
+![11 skills](https://img.shields.io/badge/skills-11-43853d)
+![Google Ads and Meta Ads](https://img.shields.io/badge/platforms-Google%20Ads%20%7C%20Meta%20Ads-f2b53c)
+![Agent Skills format](https://img.shields.io/badge/format-Agent%20Skills-555)
+[![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
+Polski | [English](README.md)
+
+![Sesja Claude Code: użytkownik każe podwoić budżet kampanii bez pytania. Ze skillem Phanesa agent niczego nie zmienia, zauważa, że Meta pokazuje 265 zakupów, a sklep miał 168 zamówień, proponuje mniejszy krok ze 110 na 130 zł z datą sprawdzenia i sposobem cofnięcia, i wykonuje tę jedną zmianę dopiero po zgodzie użytkownika.](assets/demo.gif)
+
+<sub>Prawdziwa sesja Claude Code z modelem Claude Opus 5.6 na atrapie konta reklamowego ze zmyślonymi liczbami, narysowana z jej zapisu (po angielsku). Agent miał odpowiadać krótko. Czas czekania i kilka kroków wycięto.</sub>
+
 > **Tworząc Phanesa, nie robimy tylko rzeczy komercyjnych - dzielimy się też tym, co może przydać się innym.** Dziś publikujemy darmowe skille do Google Ads i Meta Ads, bo wierzymy, że mogą pomóc każdemu, kto prowadzi lub audytuje kampanie reklamowe z pomocą AI. Jak będziesz mieć chwilę, zajrzyj na [getphanes.com](https://getphanes.com/?utm_source=github&utm_medium=readme&utm_campaign=phanes-skills). A jeśli to repo Ci się przyda, zostaw proszę gwiazdkę.
 
 Darmowe, otwarte skille dla agentów AI (programistycznych i czatowych), które pomagają audytować i poprawiać konta **Google Ads** i **Meta Ads**. Tworzy je [Phanes](https://getphanes.com/?utm_source=github&utm_medium=readme&utm_campaign=phanes-skills).
-
-**Język:** [English](README.md) | Polski
 
 Skille zamieniają ogólnego agenta AI w ostrożnego analityka kont reklamowych. Pracuje na Twoich prawdziwych danych, mówi, co działa, a co nie, wyjaśnia dlaczego i proponuje bezpieczne następne kroki. Skille każą agentowi opierać się na Twoich danych, nie zmyślać liczb i nie zmieniać niczego na koncie bez Twojej wyraźnej zgody.
 

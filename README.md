@@ -6,13 +6,24 @@
 
 # Phanes Ads Skills
 
+**Your AI agent is ready to spend your ad budget. These skills teach it to check the numbers and ask first.**
+
+![11 skills](https://img.shields.io/badge/skills-11-43853d)
+![Google Ads and Meta Ads](https://img.shields.io/badge/platforms-Google%20Ads%20%7C%20Meta%20Ads-f2b53c)
+![Agent Skills format](https://img.shields.io/badge/format-Agent%20Skills-555)
+[![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
+[Polski](README.pl.md) | English
+
+![A Claude Code session: the user asks to double a campaign's budget without asking. With the Phanes skill the agent changes nothing, notices that Meta claims 265 purchases while the shop had 168 orders, proposes a smaller step from 110 to 130 PLN with a check date and an undo, and makes that one change only after the user says yes.](assets/demo.gif)
+
+<sub>A real Claude Code session with Claude Opus 5.6 on a mock ad account with made-up numbers, drawn from its log. The agent was told to keep answers short. Waiting time and a few steps are cut.</sub>
+
 > **Building Phanes, we do not only make commercial things - we also share what may help others.** Today we are publishing free skills for Google Ads and Meta Ads, because we believe they can help anyone who runs or audits ad campaigns with the help of AI. When you have a moment, take a look at [getphanes.com](https://getphanes.com/?utm_source=github&utm_medium=readme&utm_campaign=phanes-skills). And if this repo is useful to you, please leave a star.
 
 Free, open skills for AI coding and chat agents that help you audit and improve **Google Ads** and **Meta Ads** accounts. Made by [Phanes](https://getphanes.com/?utm_source=github&utm_medium=readme&utm_campaign=phanes-skills).
 
 They turn a general-purpose AI agent into a careful ad-account analyst: it works from your real data, tells you what is working and what is not, explains why, and proposes safe next steps. The skills tell the agent to work from your data, not to invent numbers, and to change nothing in your account without your explicit approval.
-
-**Language:** English | [Polski](README.pl.md)
 
 > These skills guide an AI model, so answers can vary between runs and models. Review every recommendation before you act on it. They are not a substitute for Phanes' deterministic engine (see the end of this file).
 
