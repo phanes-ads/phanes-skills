@@ -1,6 +1,9 @@
 <p align="center">
   <a href="https://getphanes.com/?utm_source=github&utm_medium=readme&utm_campaign=phanes-skills">
-    <img src="assets/phanes-logo-horizontal.png" alt="Phanes" width="420">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/phanes-logo-dark.png">
+      <img src="assets/phanes-logo-light.png" alt="Phanes" width="320">
+    </picture>
   </a>
 </p>
 
@@ -9,7 +12,7 @@
 **Twój agent AI chętnie wyda Twój budżet reklamowy. Te skille uczą go najpierw sprawdzić liczby i zapytać.**
 
 ![11 skills](https://img.shields.io/badge/skills-11-43853d)
-![Google Ads and Meta Ads](https://img.shields.io/badge/platforms-Google%20Ads%20%7C%20Meta%20Ads-f2b53c)
+![Google Ads and Meta Ads](https://img.shields.io/badge/platforms-Google%20Ads%20%7C%20Meta%20Ads-E0653A)
 ![Agent Skills format](https://img.shields.io/badge/format-Agent%20Skills-555)
 [![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
