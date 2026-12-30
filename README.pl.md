@@ -26,6 +26,8 @@ Polski | [English](README.md)
 
 Darmowe, otwarte skille dla agentów AI (programistycznych i czatowych), które pomagają audytować i poprawiać konta **Google Ads** i **Meta Ads**. Tworzy je [Phanes](https://getphanes.com/?utm_source=github&utm_medium=readme&utm_campaign=phanes-skills).
 
+Autor: [marek-koszmarek](https://github.com/marek-koszmarek)
+
 Skille zamieniają ogólnego agenta AI w ostrożnego analityka kont reklamowych. Pracuje na Twoich prawdziwych danych, mówi, co działa, a co nie, wyjaśnia dlaczego i proponuje bezpieczne następne kroki. Skille każą agentowi opierać się na Twoich danych, nie zmyślać liczb i nie zmieniać niczego na koncie bez Twojej wyraźnej zgody.
 
 > Skille prowadzą model AI, więc odpowiedzi mogą się różnić między uruchomieniami i modelami. Każdą rekomendację sprawdź, zanim ją zastosujesz. Nie zastępują deterministycznego silnika Phanesa (patrz koniec pliku).
